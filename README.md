@@ -75,7 +75,8 @@ Phase 1 defused. How about the next one?
 That's number 2.  Keep going!
 ```
 
-ทดลองใส่ผิดเป็น `1 2 3 8 16 32` โปรแกรมหยุดที่ `explode_bomb` เพราะตัวที่ 3 ต้องเป็น 2 + 2 = 4disassemble phase_3
+ทดลองใส่ผิดเป็น `1 2 3 8 16 32` โปรแกรมหยุดที่ `explode_bomb` เพราะตัวที่ 3 ต้องเป็น 2 + 2 = 4
+disassemble phase_3
 
 ## Phase 3
 
